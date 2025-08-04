@@ -1,0 +1,40 @@
+{
+    "name": "dialogflow-server",
+    "version": "1.0.0",
+    "description": "Server for Dialogflow App",
+    "main": "server.js",
+    "dependencies": {
+        "@google-cloud/dialogflow": "^6.8.0",
+        "axios": "^1.7.7",
+        "bcryptjs": "^2.4.3",
+        "cors": "^2.8.5",
+        "dotenv": "^16.4.7",
+        "express": "^4.21.1",
+        "google-auth-library": "^9.14.2",
+        "jsonwebtoken": "^9.0.2",
+        "mongodb": "^6.9.0",
+        "mongoose": "^8.9.4",
+        "multer": "^1.4.5-lts.1",
+        "nodemailer": "^6.10.0",
+        "prop-types": "^15.8.1",
+        "react-icons": "^5.3.0",
+        "react-router": "^6.26.0",
+        "react-select": "^5.8.1",
+        "sweetalert2": "^11.6.13",
+        "uuid": "^10.0.0",
+        "uuidv4": "^6.2.13"
+    },
+    "scripts": {
+        "start": "node server.js"
+    },
+    "author": "",
+    "license": "ISC",
+    "keywords": [],
+    "devDependencies": {
+        "@babel/cli": "^7.26.4",
+        "@babel/core": "^7.26.0",
+        "@babel/node": "^7.26.0",
+        "@babel/preset-env": "^7.26.0",
+        "@types/nodemailer": "^6.4.17"
+    }
+}
